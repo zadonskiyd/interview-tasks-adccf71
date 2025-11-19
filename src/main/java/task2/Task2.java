@@ -1,5 +1,4 @@
-package task2
-
+package task2;
 /**
  * Story
  *    POTUS thinks he is all alone in the White House on Christmas Eve.
@@ -18,8 +17,8 @@ package task2
  *    The house corners are square only
  *    The radar can also see into nearby buildings
  */
-object Task2 {
-  fun allAlone(house: Array<CharArray>): Boolean {
-    return true
-  }
+public class Task2 {
+    static boolean allAlone(char[][] house) {
+        return true;
+    }
 }

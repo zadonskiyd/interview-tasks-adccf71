@@ -1,4 +1,4 @@
-package task3
+package task3;
 
 /**
  * Write a function called sumIntervals/sum_intervals that accepts an array of intervals,
@@ -46,9 +46,9 @@ package task3
  *    [30, 40]
  * ] ) => 100000030
  */
-object Task3 {
-  fun sumIntervals(intervals: Array<IntArray>): Int {
-    return 0
-  }
+public class Task3 {
+    public static int sumIntervals(int[][] intervals) {
+        // TODO: implement this method
+        return -1;
+    }
 }
-
